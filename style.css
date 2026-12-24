@@ -1,1 +1,30 @@
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f3f6fb;color:#151923;display:flex}.sidebar{width:230px;min-height:100vh;background:#101828;color:white;padding:22px;position:fixed}.sidebar h2{margin-top:0}.sidebar a{display:block;color:#d0d5dd;text-decoration:none;padding:12px;border-radius:12px;margin:8px 0}.sidebar a.active,.sidebar a:hover{background:#344054;color:#fff}.main{margin-left:230px;padding:25px;width:100%}.topbar{display:flex;justify-content:space-between;align-items:center;gap:15px}.topbar h1{margin:0}.topbar p{color:#667085}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:20px 0}.card,.panel,.chart-card{background:white;border-radius:18px;padding:20px;box-shadow:0 10px 25px rgba(16,24,40,.08)}.card span{color:#667085}.card h3{font-size:28px;margin:8px 0 0}.form-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}input,textarea,button{padding:12px;border:1px solid #d0d5dd;border-radius:12px;font-size:15px}textarea{width:100%;min-height:80px;margin:10px 0}button{background:#2563eb;color:white;border:none;cursor:pointer}button:hover{opacity:.9}.charts{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:20px 0}.chart-card{height:320px}table{width:100%;border-collapse:collapse;margin-top:12px}th,td{text-align:left;padding:12px;border-bottom:1px solid #eaecf0}.good{color:#039855;font-weight:bold}.warn{color:#dc6803;font-weight:bold}.bad{color:#d92d20;font-weight:bold}.dark{background:#0b1220;color:#f8fafc}.dark .card,.dark .panel,.dark .chart-card{background:#111827;color:#f8fafc}.dark input,.dark textarea{background:#1f2937;color:#fff;border-color:#374151}@media(max-width:900px){body{display:block}.sidebar{position:relative;width:100%;min-height:auto}.main{margin-left:0}.cards,.charts,.form-grid{grid-template-columns:1fr}.topbar{flex-direction:column;align-items:flex-start}}
+/* AI Data Analytics Dashboard - developer style: navy sidebar, blue primary, flat */
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f7f8fa;color:#17191c;display:flex}
+.sidebar{width:230px;min-height:100vh;background:#172554;color:#fff;padding:22px;position:fixed}
+.sidebar h2{margin-top:0;font-size:20px}
+.sidebar a{display:block;color:#cbd5e1;text-decoration:none;padding:11px 12px;border-radius:8px;margin:6px 0}
+.sidebar a.active,.sidebar a:hover{background:#1e3a5f;color:#fff}
+.main{margin-left:230px;padding:25px;width:100%}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.topbar h1{margin:0;font-size:26px}.topbar p{color:#5b6472}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
+.card,.panel,.chart-card{background:#fff;border:1px solid #dfe3e8;border-radius:10px;padding:20px}
+.card span{color:#5b6472}.card h3{font-size:28px;margin:8px 0 0}
+.form-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+input,textarea,button{padding:11px 12px;border:1px solid #d0d5dd;border-radius:8px;font-size:15px;font-family:inherit}
+textarea{width:100%;min-height:80px;margin:10px 0}
+button{background:#2563eb;color:#fff;border:1px solid #2563eb;cursor:pointer;font-weight:600}
+button:hover{background:#1d4ed8}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+.charts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}
+.chart-card{height:320px}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{text-align:left;padding:12px;border-bottom:1px solid #eaecf0}
+.good{color:#067647;font-weight:700}.warn{color:#b54708;font-weight:700}.bad{color:#b42318;font-weight:700}
+.dark{background:#17191c;color:#f3f4f6}
+.dark .card,.dark .panel,.dark .chart-card{background:#1f2228;border-color:#2e333b;color:#f3f4f6}
+.dark input,.dark textarea{background:#17191c;color:#fff;border-color:#2e333b}
+.dark th,.dark td{border-bottom-color:#2e333b}
+@media(max-width:900px){body{display:block}.sidebar{position:relative;width:100%;min-height:auto}.main{margin-left:0}.cards,.charts,.form-grid{grid-template-columns:1fr}.topbar{flex-direction:column;align-items:flex-start}}
